@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #f1dfc9;
+    font-family: Georgia, serif;
+}
+
+.invitation {
+    width: 430px;
+    max-width: 100%;
+    min-height: 600px;
+    position: relative;
+    background: #fff8e9;
+    border: 7px double #c49a36;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+/* Common page settings */
+
+.page {
+    display: none;
+    width: 100%;
+    min-height: 600px;
+    padding: 55px 30px 75px;
+    text-align: center;
+}
+
+.page.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Page 1 */
+
+
+.page1 {
+    background-image: url("Romantic\ Indian\ Wedding\ Silhouettes.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;   
+    /* border: 1px double #c49a36; */
+    
+}
+
+
+
+.cover-content {
+    width: 100%;
+    padding: 30px 15px;
+    border: 2px solid #d8b65c;
+}
+
+.ganesh {
+    color: #c49a36;
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.page1 .ganesh {
+    color: #ffe4a1;
+}
+
+.page1 h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.decoration {
+    color: #d2a843;
+    font-size: 25px;
+    margin: 22px 0;
+}
+
+.page1 h1 {
+    font-size: 38px;
+    color: white;
+    margin: 25px 0;
+}
+
+.page1 h1 span {
+    color: #e7c15c;
+}
+
+.subtitle {
+    font-style: italic;
+    font-size: 15px;
+    margin: 12px 0;
+}
+
+.date {
+    color: #ffe4a1;
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+/* Page 2 and Page 3 */
+
+.page2,
+.page3 {
+
+    background: #fff8e9;
+    color: #81182a;
+
+}
+
+.content {
+    width: 100%;
+}
+
+.content h1 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+.content h2 {
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+/* Venue box */
+
+.venue {
+    border: 1px solid #c49a36;
+    background: #fff1d6;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+.venue h2 {
+    color: #a87920;
+    margin: 5px 0 15px;
+}
+
+.venue p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/* Couple name */
+
+.couple {
+    color: #b8860b;
+    font-size: 32px !important;
+    margin: 25px 0 !important;
+}
+
+/* Buttons */
+
+button {
+    background: #86172b;
+    color: white;
+    border: 1px solid #c49a36;
+    border-radius: 5px;
+    padding: 12px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #c49a36;
+    color: #4b1018;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.buttons button {
+    flex: 1;
+}
+
+/* Page number */
+
+.page-number {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #a87920;
+    font-size: 12px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .invitation {
+        width: 100%;
+    }
+
+    .page {
+        padding: 45px 18px 65px;
+    }
+
+    .page1 h1 {
+        font-size: 31px;
+    }
+
+    .content h1 {
+        font-size: 25px;
+    }
+}
+
+
